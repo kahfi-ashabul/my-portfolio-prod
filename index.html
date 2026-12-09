@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashabul Kahfi | Operations &amp; Administration</title>
+<meta name="description" content="Portofolio Ashabul Kahfi di bidang Operations &amp; Administration, dengan 5+ tahun di manufaktur, dari operator mesin hingga memimpin 1 shift berisi 85+ orang.">
+<meta name="theme-color" content="#0F2C4C">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Ashabul Kahfi | Operations &amp; Administration">
+<meta property="og:description" content="Operator mesin hingga memimpin 1 shift 85+ orang: target output, K3, OEE, dan downtime. Build, Grow, Serve.">
+<meta property="og:image" content="https://kahfi-ashabul.github.io/my-portfolio-production/assets/foto/profil.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F2C4C'/%3E%3Ccircle cx='46' cy='18' r='6' fill='%234E90C7'/%3E%3Ctext x='10' y='46' font-family='Arial' font-weight='700' font-size='30' fill='white'%3EAK%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+<noscript><style>html.js .rv{opacity:1!important;transform:none!important}</style></noscript>
+</head>
+<body>
+<a class="skip" href="#main">Lewati ke konten utama</a>
+<div class="progress" aria-hidden="true"><span id="progress"></span></div>
+
+<!-- Animasi pembuka (sekali per kunjungan) -->
+<div class="intro" id="intro" aria-hidden="true">
+  <div>
+    <div class="words"><span><b style="--i:0">Build</b></span><span><b style="--i:1">Grow</b></span><span><b style="--i:2">Serve</b></span></div>
+    <div class="line"></div>
+  </div>
+</div>
+
+<!-- Tirai transisi saat klik menu -->
+<div class="shutter" id="shutter" aria-hidden="true">
+  <i style="--i:0"></i><i style="--i:1"></i><i style="--i:2"></i><i style="--i:3"></i><i style="--i:4"></i><i style="--i:5"></i>
+  <div class="lbl"><small id="sh-num">01</small><b id="sh-name">Profil</b><span class="bar"></span></div>
+</div>
+
+<header class="nav" id="nav">
+  <div class="nav-in">
+    <a class="brand" href="#beranda" data-nav><span class="dot"></span><span class="name">ASHABUL KAHFI</span><span class="sr">Ke atas</span></a>
+    <nav class="links" id="links" aria-label="Navigasi utama">
+      <a href="#profil" data-nav>Profil</a>
+      <a href="#prinsip" data-nav>Prinsip</a>
+      <a href="#kompetensi" data-nav>Kompetensi</a>
+      <a href="#pengalaman" data-nav>Pengalaman</a>
+      <a href="#galeri" data-nav id="nav-galeri" class="gone">Galeri</a>
+      <a href="#pendidikan" data-nav>Pendidikan</a>
+      <a href="#kontak" data-nav>Kontak</a>
+    </nav>
+    <button class="burger" id="burger" type="button" aria-label="Buka menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- 00 BERANDA -->
+  <section class="sec hero" id="beranda" data-name="Beranda" data-num="00">
+    <div class="hero-photo" id="hero-photo"><img id="hero-img" alt="" decoding="async" fetchpriority="high"></div>
+    <div class="hero-shade"></div>
+    <div class="hero-dots"></div>
+    <svg class="arcs" id="arcs" viewBox="0 0 800 800" aria-hidden="true">
+      <circle class="fill" cx="800" cy="400" r="240"/>
+      <circle pathLength="1" style="--i:0" cx="800" cy="400" r="240"/>
+      <circle pathLength="1" style="--i:1" cx="800" cy="400" r="320"/>
+      <circle pathLength="1" style="--i:2" cx="800" cy="400" r="400" opacity=".75"/>
+      <circle pathLength="1" style="--i:3" cx="800" cy="400" r="480" opacity=".5"/>
+      <circle pathLength="1" style="--i:4" cx="800" cy="400" r="560" opacity=".3"/>
+    </svg>
+    <div class="wrap hero-in">
+      <div class="hero-copy" id="hero-copy">
+        <span class="eyebrow" id="h-eyebrow"></span>
+        <h1 id="h-headline"></h1>
+        <p class="sub" id="h-sub"></p>
+        <div class="cta" id="h-cta"></div>
+        <div class="stats" id="h-stats"></div>
+      </div>
+      <div class="hero-side">
+        <div class="portrait">
+          <svg class="ring2" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" vector-effect="non-scaling-stroke"/></svg>
+          <svg class="ring" viewBox="0 0 100 100" aria-hidden="true"><circle cx="50" cy="50" r="49" vector-effect="non-scaling-stroke"/></svg>
+          <div class="avatar" id="avatar">AK<img id="avatar-img" alt="Foto Ashabul Kahfi"></div>
+          <span class="chip c1">Build</span><span class="chip c2">Grow</span><span class="chip c3">Serve</span>
+        </div>
+      </div>
+    </div>
+    <div class="cue" aria-hidden="true"></div>
+    <div class="ticker" aria-hidden="true"><div class="track" id="ticker"></div></div>
+  </section>
+
+  <!-- 01 PROFIL -->
+  <section class="sec light" id="profil" data-name="Profil" data-num="01">
+    <div class="wrap">
+      <div class="sh rv"><span class="num">01</span><span class="kicker">Tentang saya</span><h2><span class="mask"><span>Latar belakang singkat</span></span></h2><span class="rule"></span></div>
+      <div class="profil-grid">
+        <div>
+          <p class="profil-text rv" id="profil-text"></p>
+          <div class="tools rv" id="tools" style="--d:.1s"></div>
+        </div>
+        <div class="rv" style="--d:.15s">
+          <figure class="work-photo opt" id="work-photo" data-photo-wrap data-file="assets/foto/profil-kerja.jpg"><img id="work-img" alt="Ashabul Kahfi saat bekerja" decoding="async"></figure>
+          <ul class="fact" id="fakta"></ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 02 PRINSIP -->
+  <section class="sec dark2" id="prinsip" data-name="Prinsip" data-num="02">
+    <span class="deco a"></span><span class="deco b"></span>
+    <div class="wrap">
+      <div class="sh rv"><span class="num">02</span><span class="kicker">Motto</span><h2><span class="mask"><span>Prinsip kerja saya</span></span></h2><span class="rule"></span></div>
+      <div class="motto rv" role="img" aria-label="Build. Grow. Serve."><span class="mw">Build.</span><span class="mw">Grow.</span><span class="mw">Serve.</span></div>
+      <p class="motto-intro rv" id="pr-intro"></p>
+      <div class="bgs rv" id="bgs"></div>
+    </div>
+  </section>
+
+  <!-- 03 KOMPETENSI -->
+  <section class="sec light2" id="kompetensi" data-name="Kompetensi" data-num="03">
+    <div class="wrap">
+      <div class="sh rv"><span class="num">03</span><span class="kicker">Kompetensi utama</span><h2><span class="mask"><span>Yang saya kuasai</span></span></h2><span class="rule"></span></div>
+      <div class="cgrid" id="cgrid"></div>
+    </div>
+  </section>
+
+  <!-- 04 PENGALAMAN -->
+  <section class="sec dark" id="pengalaman" data-name="Pengalaman" data-num="04">
+    <span class="deco a"></span><span class="deco b"></span>
+    <div class="wrap">
+      <div class="sh rv"><span class="num">04</span><span class="kicker">Pengalaman kerja</span><h2><span class="mask"><span>Dari lantai produksi, selangkah demi selangkah</span></span></h2><span class="rule"></span></div>
+      <div class="stairs rv" id="stairs"></div>
+      <div class="tl" id="tl"></div>
+    </div>
+  </section>
+
+  <!-- 05 GALERI -->
+  <section class="sec light hidden" id="galeri" data-name="Galeri" data-num="05">
+    <div class="wrap">
+      <div class="sh rv"><span class="num">05</span><span class="kicker">Jejak kegiatan</span><h2><span class="mask"><span>Di lapangan dan di komunitas</span></span></h2><span class="rule"></span></div>
+      <div class="gal rv" id="gal"></div>
+    </div>
+  </section>
+
+  <!-- 06 PENDIDIKAN -->
+  <section class="sec light2" id="pendidikan" data-name="Pendidikan" data-num="06">
+    <div class="wrap">
+      <div class="sh rv"><span class="num">06</span><span class="kicker">Pendidikan &amp; organisasi</span><h2><span class="mask"><span>Belajar sambil bekerja</span></span></h2><span class="rule"></span></div>
+      <div class="edu-grid">
+        <div><h3 class="col rv">Pendidikan</h3><div id="edu"></div></div>
+        <div><h3 class="col rv">Organisasi</h3><div id="org"></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 07 KONTAK -->
+  <section class="sec dark kontak" id="kontak" data-name="Kontak" data-num="07">
+    <span class="deco a"></span><span class="deco b"></span>
+    <div class="wrap">
+      <div class="sh rv"><span class="num">07</span><span class="kicker">Kontak</span><h2><span class="mask"><span>Mari berdiskusi</span></span></h2><span class="rule"></span></div>
+      <h2 class="rv" id="k-judul" style="--d:.1s"></h2>
+      <div class="cgr rv" id="cgr" style="--d:.25s"></div>
+      <div class="foot rv">
+        <b>Build <i>·</i> Grow <i>·</i> Serve</b>
+        <span id="foot-copy"></span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- Lightbox galeri -->
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Pratinjau foto">
+  <button class="x" type="button" aria-label="Tutup">&times;</button>
+  <button class="p" type="button" aria-label="Foto sebelumnya">&lsaquo;</button>
+  <figure><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+  <button class="n" type="button" aria-label="Foto berikutnya">&rsaquo;</button>
+</div>
+
+<noscript><p style="position:relative;z-index:999;background:#fff;color:#16212E;padding:20px;text-align:center">Aktifkan JavaScript untuk melihat portofolio ini. Kontak: ashabulkahfi1986@gmail.com | linkedin.com/in/kahfi-ashabul</p></noscript>
+
+<script src="js/content.js"></script>
+<script src="js/main.js"></script>
+<script src="js/fx.js"></script>
+<script>setTimeout(function(){if(!window.__akReady){document.documentElement.classList.add('failsafe')}},4500);</script>
+</body>
+</html>
