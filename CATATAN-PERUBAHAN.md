@@ -78,3 +78,4 @@ Saat foto ditambahkan ke kartu pendidikan, baris yang menampilkan lencana (`IPK 
 - **Tombol:** bagian atas (hero) kini punya empat kotak: Kirim Email, WhatsApp, Unduh CV, LinkedIn, semuanya terisi saat hover. Kirim Email punya garis kuning dengan riak air yang menyebar keluar (jeda diatur lewat `2.4s` pada `.rp` di `css/style.css`) (mati otomatis jika "kurangi gerakan" aktif). Bagian Kontak di bawah tidak lagi memakai kotak tombol, hanya baris info (Email, Telepon, Lokasi, LinkedIn, CV).
 - Untuk mematikan semua efek kursor, hapus baris `<script src="js/fx.js">` di `index.html` (titik scroll ikut mati).
 
+- **Headline:** kini tiga baris (Build the system. / Grow with responsibility. / Serve the team.), dengan kata pertama tiap baris berwarna aksen. Tanda `|` di `headline` pada `js/content.js` memisahkan baris. Kalimat tentang perjalanan karier dipindah ke paragraf di bawah headline.

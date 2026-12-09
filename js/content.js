@@ -44,8 +44,8 @@ window.SITE = {
       pageTitle: "Ashabul Kahfi | Operations & Administration",
       description: "Portofolio Ashabul Kahfi di bidang Operations & Administration, dengan 5+ tahun di manufaktur, dari operator mesin hingga memimpin 1 shift berisi 85+ orang, target output, K3, OEE dan downtime.",
       eyebrow: "Operations & Administration",
-      headline: "Dari operator mesin produksi hingga memimpin 1 shift berisi 85+ orang.",
-      sub: "Lulusan S1 Manajemen dengan 5+ tahun di manufaktur berskala besar. Mengenal lantai produksi dari bawah: mengoperasikan mesin, menjadwalkan shift, mengawasi operasional harian, menjaga target output dan kepatuhan K3, serta membaca data OEE dan downtime.",
+      headline: "Build the system.|Grow with responsibility.|Serve the team.",
+      sub: "Berawal dari operator mesin produksi hingga dipercaya memimpin 1 shift berisi 85+ orang (acting). Lulusan S1 Manajemen dengan 5+ tahun di manufaktur berskala besar, terbiasa menjadwalkan shift, mengawasi operasional harian, menjaga target output dan kepatuhan K3, serta membaca data OEE dan downtime.",
       stats: [
         { v: 5,  s: "+", l: "Tahun di manufaktur" },
         { v: 85, s: "+",  l: "Orang dalam 1 shift yang dipimpin (acting)" },

@@ -30,8 +30,11 @@
     return n.toLocaleString('id-ID', { minimumFractionDigits: dec, maximumFractionDigits: dec });
   }
   function splitWords(t) {
-    return t.split(' ').map(function (w, i) {
-      return '<span class="w"><span style="--i:' + i + '">' + w + '</span></span>';
+    var i = 0;
+    return t.split('|').map(function (line) {
+      return '<span class="ln">' + line.split(' ').map(function (w) {
+        return '<span class="w"><span style="--i:' + (i++) + '">' + w + '</span></span>';
+      }).join('') + '</span>';
     }).join('');
   }
 
@@ -41,7 +44,7 @@
     $('#h-eyebrow').textContent = d.eyebrow;
     var h = $('#h-headline');
     h.innerHTML = splitWords(d.headline);
-    h.setAttribute('aria-label', d.headline);
+    h.setAttribute('aria-label', d.headline.replace(/\|/g, ' '));
     $('#h-sub').textContent = d.sub;
 
     $('#h-cta').innerHTML =
